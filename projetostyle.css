@@ -1,6 +1,7 @@
 body {
     background: linear-gradient(#3e0e97, #140236, #09011a, #06001a);
     font-family: Arial, sans-serif;
+    margin: 0;
 }
 
 .projetos {
@@ -432,4 +433,5 @@ hr {
 .separacao {
     border-top: solid 1.5px #22d3ee;
     margin-top: 3vw;
+
 }
